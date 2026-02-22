@@ -50,7 +50,7 @@ Four regression models were compared using `GridSearchCV` with 5-fold cross-vali
 
 Each model was tuned over polynomial degree (1–3), interaction-only features, and model-specific hyperparameters (alpha, l1_ratio). The best model was selected based on the highest Test R² score.
 
-For full implementation details, see the [Jupyter Notebook](FinalAssignment.ipynb).
+For full implementation details, see the [Jupyter Notebook](https://github.com/quooky/medical-insurance-regression/blob/main/IBM-Linear%20Regression%20Finalproject.ipynb).
 
 ---
 
